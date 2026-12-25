@@ -54,10 +54,9 @@ export const translations = {
     },
     projects: {
       heading: 'Featured Projects',
-      subtitle: 'Selected full-stack web applications, cloud verification systems, and algorithmic platforms.',
+      subtitle: 'Selected full-stack web applications and cloud verification systems.',
       filterAll: 'All',
       filterWeb: 'Web Development',
-      filterDsa: 'DSA',
       searchLabel: 'Search projects',
       searchPlaceholder: 'Search projects by title, description or technology (e.g. React, C++, Express)...',
       showingCount: 'Showing {count} projects',
@@ -183,7 +182,7 @@ export const translations = {
       sourcesLabel: 'Verified Sources:',
       retry: 'Retry',
       errorMessage: 'Unable to connect to AI assistant. Please check your connection and try again.',
-      unknownResponse: "I could not find a verified match for your question. I am strictly grounded in Sumit Kumar's portfolio records. Try asking about his projects (RESTIFY, EC LAB, DSA Practice Suite), skills (C++, React, Node.js), education (SAGE University B.Tech), achievements, or contact details.",
+      unknownResponse: "I could not find a verified match for your question. I am strictly grounded in Sumit Kumar's portfolio records. Try asking about his projects (RESTIFY, EC LAB), skills (C++, React, Node.js), education (SAGE University B.Tech), achievements, or contact details.",
     },
     education: {
       heading: 'Education & Experience',
@@ -292,10 +291,9 @@ export const translations = {
     },
     projects: {
       heading: 'प्रमुख प्रोजेक्ट्स',
-      subtitle: 'चयनित फुल-स्टैक वेब ऐप्लिकेशन्स, क्लाउड वेरिफिकेशन सिस्टम्स और एल्गोरिथमिक प्लेटफॉर्म्स।',
+      subtitle: 'चयनित फुल-स्टैक वेब ऐप्लिकेशन्स और क्लाउड वेरिफिकेशन सिस्टम्स।',
       filterAll: 'सभी',
       filterWeb: 'वेब डेवलपमेंट',
-      filterDsa: 'डीएसए',
       searchLabel: 'प्रोजेक्ट खोजें',
       searchPlaceholder: 'शीर्षक, विवरण या तकनीक (उदा. React, C++, Express) से खोजें...',
       showingCount: '{count} प्रोजेक्ट्स प्रदर्शित',

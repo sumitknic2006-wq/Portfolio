@@ -17,7 +17,7 @@ The system is architected as a decoupled, full-stack web application consisting 
 |  React 19 + Vite 6 + Tailwind CSS v4 + Framer Motion + Lucide      |
 |  - Client-side Routing (React Router)                              |
 |  - Dynamic Theme & Locale State                                    |
-|  - Verified Showcase (RESTIFY, EC LAB, DSA Practice Suite)          |
+|  - Verified Showcase (RESTIFY, EC LAB)                               |
 +---------------------------------+----------------------------------+
                                   |
                         HTTPS / JSON REST API

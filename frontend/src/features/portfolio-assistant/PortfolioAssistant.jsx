@@ -110,7 +110,7 @@ export default function PortfolioAssistant() {
     if (q.includes('project') || q.includes('build') || q.includes('portfolio')) {
       return {
         text:
-          'Sumit has built 3 verified portfolio projects: 1. RESTIFY (Digital Wellbeing & Telemetry, live on Vercel/Render), 2. EC LAB (Smart Laboratory Project Repository & QR/NFC Verification System, live on Vercel/Render), and 3. DSA in C++ Practice Suite (Algorithmic problem-solving repository).',
+          'Sumit has built 2 featured portfolio projects: 1. RESTIFY (Digital Wellbeing & Telemetry, live on Vercel/Render), and 2. EC LAB (Smart Laboratory Project Repository & QR/NFC Verification System, live on Vercel/Render).',
         sources: [{ type: 'project', title: 'Portfolio Projects', link: '/#projects' }],
       };
     }

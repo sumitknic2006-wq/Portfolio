@@ -78,7 +78,7 @@ export async function seedDatabase(customUri = null) {
     const activeProjectSlugs = devFixtures.projects.map((p) => p.slug);
     if (!isDryRun && mongoose.connection.readyState === 1) {
       await Project.deleteMany({
-        slug: { $in: ['stocksaathi-ai', 'investor-management-app'], $nin: activeProjectSlugs },
+        slug: { $in: ['stocksaathi-ai', 'investor-management-app', 'dsa-in-cpp'], $nin: activeProjectSlugs },
       });
     }
 

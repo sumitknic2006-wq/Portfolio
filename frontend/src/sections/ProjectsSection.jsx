@@ -21,7 +21,6 @@ export default function ProjectsSection() {
   const filterTabs = [
     { label: t('projects.filterAll'), value: 'All' },
     { label: t('projects.filterWeb'), value: 'Web Development' },
-    { label: t('projects.filterDsa'), value: 'DSA' },
   ];
 
   // Fetch projects from backend API

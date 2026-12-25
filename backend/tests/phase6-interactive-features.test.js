@@ -25,8 +25,8 @@ describe('Phase 6 — Advanced Interactive Features Validation', () => {
   // 1. Project Category Filtering & Search
   // ---------------------------------------------------------------------------
   describe('1. Project Filtering and Search', () => {
-    it('supports all required category filters: All, Web Development, DSA', async () => {
-      const categories = ['Web Development', 'DSA'];
+    it('supports all required category filters: All, Web Development', async () => {
+      const categories = ['Web Development'];
       for (const cat of categories) {
         const res = await request(app)
           .get(`/api/v1/projects?category=${encodeURIComponent(cat)}`)
@@ -69,10 +69,10 @@ describe('Phase 6 — Advanced Interactive Features Validation', () => {
       const reactResults = runSearch('React');
       assert.ok(reactResults.length >= 2, 'React should match RESTIFY and EC LAB');
 
-      // Search by C++ technology
-      const cppResults = runSearch('C++');
-      assert.equal(cppResults.length, 1);
-      assert.equal(cppResults[0].slug, 'dsa-in-cpp');
+      // Search by AWS technology
+      const awsResults = runSearch('AWS S3');
+      assert.equal(awsResults.length, 1);
+      assert.equal(awsResults[0].slug, 'ec-lab');
 
       // Combined Category + Search
       const webEcLab = runSearch('EC LAB', 'Web Development');

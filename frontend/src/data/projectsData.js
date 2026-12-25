@@ -69,38 +69,4 @@ export const projectsData = [
     github: 'https://github.com/sumitknic2006-wq/EC-Lab',
     statusBadge: 'Live Verified Deployment',
   },
-  {
-    slug: 'dsa-in-cpp',
-    title: 'DSA in C++ Practice Suite',
-    subtitle: 'Algorithmic Solutions & Complexity Analysis Suite',
-    category: 'DSA',
-    categoryTag: 'DSA',
-    isVerified: true,
-    thumbnail: '/images/dsa-architecture.svg',
-    summary:
-      'Curated C++ algorithmic repository focusing on standard problem-solving patterns, step-by-step dry runs, and optimal asymptotic time/space complexity.',
-    description:
-      'A systematic problem-solving suite documenting C++ implementations for core algorithmic paradigms encountered on LeetCode and competitive programming platforms, complete with edge case analysis and invariant proofs.',
-    problem:
-      'Algorithmic learning often lacks clear documentation of dry-runs and time/space tradeoff rationales between naive and optimal solutions.',
-    solution:
-      'A structured collection classifying problems by algorithmic patterns (Two Pointers, Sliding Window, Monotonic Stack, BST) with thorough commentary and asymptotic benchmarking.',
-    technologies: ['C++', 'STL', 'Algorithms', 'Data Structures', 'LeetCode'],
-    features: [
-      'Comprehensive pattern implementations in modern standard C++',
-      'Step-by-step dry-run traces documenting pointer evolutions',
-      'Formal Big-O time and space complexity evaluations',
-      'Edge case validation suites for null pointers, duplicate values, and bounds',
-    ],
-    contribution:
-      'Authoring clean C++ solutions utilizing optimal STL containers, documenting logic dry-runs, and maintaining code structure on GitHub.',
-    architecture:
-      'Structured C++ code modules categorized by algorithmic category with companion markdown specifications.',
-    challenges:
-      'Refining iterative solutions for complex tree traversals to achieve O(1) auxiliary space beyond recursion stacks.',
-    liveDemo: '#dsa',
-    backendUrl: '',
-    github: 'https://github.com/sumitknic2006-wq',
-    statusBadge: 'Active Daily Practice',
-  },
 ];

@@ -39,7 +39,6 @@ This document catalogs every planned capability, visual standard, interactive be
 - [x] **Featured Projects Showcase**:
   - **RESTIFY**: Digital wellbeing and screen-time telemetry platform
   - **EC LAB**: Smart laboratory project repository and QR/NFC verification system
-  - **DSA Practice Suite**: Algorithmic problem solver in C++
 - [x] **Reusable Project Detail Pages**:
   - Dynamic routing via `/projects/:slug`
   - Overview, key architectural features, technology stack tags, GitHub repository and demo links

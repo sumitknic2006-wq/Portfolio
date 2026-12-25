@@ -37,9 +37,8 @@ This document catalogs every planned capability, visual standard, interactive be
   - Database: MongoDB, Mongoose ODM, MongoDB Atlas
   - Core CS: C++, Data Structures & Algorithms, OOP, Git/GitHub
 - [x] **Featured Projects Showcase**:
-  - **RESTIFY**: API workflow and testing tool
-  - **StockSaathi AI**: Financial analytics and market surveillance companion
-  - **Investor Management App**: Full-stack capital management and investor tracking platform
+  - **RESTIFY**: Digital wellbeing and screen-time telemetry platform
+  - **EC LAB**: Smart laboratory project repository and QR/NFC verification system
   - **DSA Practice Suite**: Algorithmic problem solver in C++
 - [x] **Reusable Project Detail Pages**:
   - Dynamic routing via `/projects/:slug`

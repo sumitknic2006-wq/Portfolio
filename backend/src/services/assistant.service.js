@@ -34,8 +34,9 @@ Contact Email: ${profile.email}`);
     normalized.includes('work') ||
     normalized.includes('काम') ||
     normalized.includes('restify') ||
-    normalized.includes('stocksaathi') ||
-    normalized.includes('investor') ||
+    normalized.includes('ec-lab') ||
+    normalized.includes('ec lab') ||
+    normalized.includes('eclab') ||
     normalized.includes('built') ||
     normalized.includes('build') ||
     normalized.includes('बनाया');
@@ -46,8 +47,7 @@ Contact Email: ${profile.email}`);
       const pTitle = (p.title || '').toLowerCase();
       const pSlug = (p.slug || '').toLowerCase();
       if (normalized.includes('restify') && (pSlug.includes('restify') || pTitle.includes('restify'))) return true;
-      if (normalized.includes('stock') && (pSlug.includes('stock') || pTitle.includes('stock'))) return true;
-      if (normalized.includes('investor') && (pSlug.includes('investor') || pTitle.includes('investor'))) return true;
+      if ((normalized.includes('ec-lab') || normalized.includes('ec lab') || normalized.includes('eclab')) && (pSlug.includes('ec-lab') || pTitle.includes('ec lab'))) return true;
       // If general project query, return top published projects
       return true;
     });

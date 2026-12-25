@@ -31,9 +31,9 @@ export async function generateMockContent({
     return 'RESTIFY is a digital wellbeing and screen-time control platform developed by Sumit Kumar. It helps users manage digital distractions and monitor device usage through an intuitive dashboard with analytics and scheduled session blocks.';
   }
 
-  // Question about StockSaathi AI
-  if (lowerMsg.includes('stocksaathi') || lowerMsg.includes('stock')) {
-    return 'StockSaathi AI is an AI-powered stock market and financial insights platform that simplifies equity research, market trend analysis, and portfolio intelligence for retail investors.';
+  // Question about EC LAB
+  if (lowerMsg.includes('ec-lab') || lowerMsg.includes('ec lab') || lowerMsg.includes('eclab')) {
+    return 'EC LAB is a Smart Laboratory Project Repository & Verification System built with React, Express, MongoDB, AWS S3, and AWS KMS featuring multi-role reviews, private asset storage, and QR/NFC verification.';
   }
 
   // Question about technologies / skills

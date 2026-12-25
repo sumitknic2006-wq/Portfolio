@@ -25,8 +25,8 @@ describe('Phase 6 — Advanced Interactive Features Validation', () => {
   // 1. Project Category Filtering & Search
   // ---------------------------------------------------------------------------
   describe('1. Project Filtering and Search', () => {
-    it('supports all required category filters: All, Web Development, AI/ML, FinTech, DSA', async () => {
-      const categories = ['Web Development', 'AI/ML', 'FinTech', 'DSA'];
+    it('supports all required category filters: All, Web Development, DSA', async () => {
+      const categories = ['Web Development', 'DSA'];
       for (const cat of categories) {
         const res = await request(app)
           .get(`/api/v1/projects?category=${encodeURIComponent(cat)}`)
@@ -67,7 +67,7 @@ describe('Phase 6 — Advanced Interactive Features Validation', () => {
 
       // Search by technology
       const reactResults = runSearch('React');
-      assert.ok(reactResults.length >= 3, 'React should match RESTIFY, StockSaathi, Investor App');
+      assert.ok(reactResults.length >= 2, 'React should match RESTIFY and EC LAB');
 
       // Search by C++ technology
       const cppResults = runSearch('C++');
@@ -75,9 +75,9 @@ describe('Phase 6 — Advanced Interactive Features Validation', () => {
       assert.equal(cppResults[0].slug, 'dsa-in-cpp');
 
       // Combined Category + Search
-      const fintechReact = runSearch('React', 'FinTech');
-      assert.equal(fintechReact.length, 1);
-      assert.equal(fintechReact[0].slug, 'investor-management-app');
+      const webEcLab = runSearch('EC LAB', 'Web Development');
+      assert.equal(webEcLab.length, 1);
+      assert.equal(webEcLab[0].slug, 'ec-lab');
 
       // Clear/Reset test
       const allReset = runSearch('', 'All');

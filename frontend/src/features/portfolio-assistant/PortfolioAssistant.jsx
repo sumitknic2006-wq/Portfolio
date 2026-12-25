@@ -99,26 +99,18 @@ export default function PortfolioAssistant() {
       };
     }
 
-    if (q.includes('stocksaathi') || q.includes('stock')) {
+    if (q.includes('ec-lab') || q.includes('ec lab') || q.includes('eclab')) {
       return {
         text:
-          'StockSaathi AI is an intelligent inventory intelligence system designed to detect dead stock, forecast clearance windows, and generate automated promotional discount strategies for Indian micro-retailers. Built with React, Tailwind CSS, and predictive algorithms.',
-        sources: [{ type: 'project', title: 'StockSaathi AI', link: '/projects/stocksaathi-ai' }],
-      };
-    }
-
-    if (q.includes('investor')) {
-      return {
-        text:
-          'The Investor Management App is an enterprise-grade administrative portal developed with the MERN stack. It tracks angel/VC investor relationships, capital allocations, round dilutions, and archives meeting documentation with strict Mongoose validation.',
-        sources: [{ type: 'project', title: 'Investor Management App', link: '/projects/investor-management-app' }],
+          'EC LAB is an institutional Smart Laboratory Project Repository & Verification System built with React 19, Express 5, MongoDB Atlas, AWS S3, and AWS KMS. It supports multi-role reviews, private encrypted schematic storage, server-authoritative QR verification, and NFC verification architecture, deployed live on Vercel and Render.',
+        sources: [{ type: 'project', title: 'EC LAB', link: '/projects/ec-lab' }],
       };
     }
 
     if (q.includes('project') || q.includes('build') || q.includes('portfolio')) {
       return {
         text:
-          'Sumit has built 4 verified portfolio projects: 1. RESTIFY (Digital Wellbeing & Telemetry, live on Vercel/Render), 2. StockSaathi AI (Micro-retailer dead stock recovery), 3. Investor Management App (MERN FinTech portal), and 4. DSA in C++ Practice Suite (Algorithmic problem-solving repository).',
+          'Sumit has built 3 verified portfolio projects: 1. RESTIFY (Digital Wellbeing & Telemetry, live on Vercel/Render), 2. EC LAB (Smart Laboratory Project Repository & QR/NFC Verification System, live on Vercel/Render), and 3. DSA in C++ Practice Suite (Algorithmic problem-solving repository).',
         sources: [{ type: 'project', title: 'Portfolio Projects', link: '/#projects' }],
       };
     }

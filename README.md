@@ -239,5 +239,5 @@ cd backend && npm run seed
 - **Author**: Sumit Kumar
 - **Academic Standing**: 2nd Year B.Tech Computer Science & Engineering, SAGE University, Indore
 - **Core Focus**: Full-Stack Web Development (MERN), Data Structures & Algorithms in C++
-- **Featured Projects**: RESTIFY, StockSaathi AI, Investor Management App, DSA Practice Suite
+- **Featured Projects**: RESTIFY, EC LAB, DSA Practice Suite
 - **Achievements**: Google Cloud Arcade Badges, University Hackathon Participant

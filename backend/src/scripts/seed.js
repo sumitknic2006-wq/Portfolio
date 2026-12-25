@@ -74,7 +74,14 @@ export async function seedDatabase(customUri = null) {
     results.profile = devFixtures.profile.name;
     console.log(`  ✓ Profile: ${devFixtures.profile.name} (${devFixtures.profile.headline})`);
 
-    // 2. Seed / Upsert Projects (Idempotent by unique slug)
+    // 2. Seed / Upsert Projects (Idempotent by unique slug) & prune retired projects
+    const activeProjectSlugs = devFixtures.projects.map((p) => p.slug);
+    if (!isDryRun && mongoose.connection.readyState === 1) {
+      await Project.deleteMany({
+        slug: { $in: ['stocksaathi-ai', 'investor-management-app'], $nin: activeProjectSlugs },
+      });
+    }
+
     for (const project of devFixtures.projects) {
       const projDoc = new Project({ ...project, isPublished: true });
       await projDoc.validate();

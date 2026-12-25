@@ -21,8 +21,6 @@ export default function ProjectsSection() {
   const filterTabs = [
     { label: t('projects.filterAll'), value: 'All' },
     { label: t('projects.filterWeb'), value: 'Web Development' },
-    { label: t('projects.filterAi'), value: 'AI/ML' },
-    { label: t('projects.filterFintech'), value: 'FinTech' },
     { label: t('projects.filterDsa'), value: 'DSA' },
   ];
 

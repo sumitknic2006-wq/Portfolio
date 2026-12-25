@@ -59,7 +59,7 @@ test('Integration: GET /api/v1/projects fulfills ProjectCard and filter tabs', a
   // Test All projects
   const resAll = await request(app).get('/api/v1/projects');
   assert.equal(resAll.status, 200);
-  assert.ok(resAll.body.data.length >= 4);
+  assert.ok(resAll.body.data.length >= 3);
 
   const firstProj = resAll.body.data[0];
   assert.ok(firstProj.slug);

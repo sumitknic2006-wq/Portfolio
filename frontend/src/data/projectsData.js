@@ -35,72 +35,39 @@ export const projectsData = [
     statusBadge: 'Live Verified Deployment',
   },
   {
-    slug: 'stocksaathi-ai',
-    title: 'StockSaathi AI',
-    subtitle: 'AI-Powered Dead Stock Recovery for Small Retailers',
-    category: 'AI/ML',
-    categoryTag: 'AI/ML',
-    isVerified: false,
-    thumbnail: '/images/stocksaathi-architecture.svg',
+    slug: 'ec-lab',
+    title: 'EC LAB',
+    subtitle: 'Smart Laboratory Project Repository & Verification System',
+    category: 'Web Development',
+    categoryTag: 'Web Development',
+    isVerified: true,
+    thumbnail: '/images/ec-lab-architecture.svg',
     summary:
-      'Intelligent inventory intelligence system designed to detect dead stock, forecast clearance windows, and generate automated promotional discount strategies.',
+      'Institutional laboratory project platform with multi-role governance, private AWS S3 asset storage, server-authoritative QR verification, and NFC hardware verification architecture.',
     description:
-      'StockSaathi AI addresses the chronic capital lockup faced by local micro-retailers in India due to stagnant inventory. By analyzing historical sales velocity and seasonal trends, the platform recommends dynamic markdown schedules and bundled promotional strategies.',
+      'EC LAB is an institutional engineering laboratory platform built for the Department of Electronics & Communication Engineering. It manages the end-to-end governance lifecycle for student capstone deliverables, proprietary hardware schematics, PCB designs, and laboratory apparatus with role-based departmental reviews, private AWS S3 cloud storage, canonical QR verification, and NXP NTAG424 DNA NFC cryptographic verification architecture.',
     problem:
-      'Small and medium retail shops frequently suffer substantial cash flow losses due to capital trapped in unsold items and seasonal dead stock without access to expensive enterprise ERP tools.',
+      'Academic hardware and engineering capstone projects frequently lack centralized archival, protected intellectual property storage for schematics and PCB Gerber files, and reliable physical verification for benchtop laboratory apparatus.',
     solution:
-      'A lightweight web companion featuring predictive inventory velocity flags, AI-generated local language clearance copy, and actionable discount thresholds.',
-    technologies: ['React', 'Tailwind CSS', 'Node.js', 'Express.js', 'Predictive Analytics'],
+      'A full-stack MERN + AWS platform featuring role-based dashboards for students, faculty reviewers, and administrators, multi-stage review workflows, SSE-S3 encrypted private storage with 300-second presigned URLs, printable QR verification badges, and automated MongoDB-to-S3 backup recovery.',
+    technologies: ['React', 'Node.js', 'Express.js', 'MongoDB', 'Mongoose', 'AWS S3', 'AWS KMS', 'Tailwind CSS'],
     features: [
-      'Dead stock risk scoring based on sales velocity and days-on-shelf metrics',
-      'Interactive markdown simulator evaluating profit margin tradeoffs',
-      'Automated promotional messaging copy generator for local customer outreach',
-      'Responsive inventory management dashboard with categorization tags',
+      'Multi-role academic governance dashboards for Students, Faculty Reviewers, and Administrators',
+      'Multi-stage review workflow (draft → submitted → under_review → approved / rejected) with faculty feedback',
+      'Private AWS S3 asset storage with SSE-S3 AES256 encryption and 300-second presigned download URLs',
+      'Server-authoritative QR code verification (/verify/qr/:identifier) and printable A4 laboratory badges',
+      'Granular access request approval engine and cryptographic NFC (NTAG424 DNA) verification architecture',
     ],
     contribution:
-      'Formulated domain problem statement, authored component architecture, designed user journey for non-technical shop owners, and built the frontend prototype.',
+      'Architected and built the full-stack React 19 + Express 5 platform, implemented session-based RBAC authentication, integrated AWS S3 private storage and KMS key adapters, built QR badge verification, and deployed production pipelines on Vercel and Render.',
     architecture:
-      'Modular client interface interfacing with predictive scoring service and Express middleware pipeline.',
+      'React 19 + Vite SPA on Vercel communicates with an Express 5.3 REST API on Render backed by MongoDB Atlas (Mongoose) for projects, sessions, and access requests, alongside AWS S3 for encrypted private deliverables and AWS KMS for cryptographic key operations.',
     challenges:
-      'Creating an interface intuitive enough for traditional shopkeepers without requiring complex inventory accounting knowledge.',
-    liveDemo: '#',
-    backendUrl: '',
-    github: 'https://github.com/sumitknic2006-wq',
-    statusBadge: 'Prototype / In Progress',
-  },
-  {
-    slug: 'investor-management-app',
-    title: 'Investor Management App',
-    subtitle: 'Investment Tracking & Portfolio Capital Analytics',
-    category: 'FinTech',
-    categoryTag: 'FinTech',
-    isVerified: false,
-    thumbnail: '/images/investor-architecture.svg',
-    summary:
-      'Full-stack management portal for tracking investor relationships, capital allocations, portfolio valuation logs, and shareholder correspondence.',
-    description:
-      'A structured enterprise-grade portal developed with the MERN stack to maintain investor directories, record round allocations, calculate ownership dilution estimates, and archive meeting memorandums.',
-    problem:
-      'Early-stage founders and investment groups manage critical financial relations across fragmented spreadsheets, risking calculation oversights and broken audit trails.',
-    solution:
-      'A centralized database-backed administrative portal with strict schema validation, structured transaction logging, and intuitive investor profile cards.',
-    technologies: ['React', 'Node.js', 'Express.js', 'MongoDB', 'Mongoose ODM', 'Tailwind CSS'],
-    features: [
-      'Directory of investor contacts, categorized by angel, VC, and institutional tiers',
-      'Capital investment ledger tracking tranche release dates and ownership shares',
-      'Schema-validated RESTful CRUD endpoints with Mongoose middleware',
-      'Dilution and ownership summary cards with visual share metrics',
-    ],
-    contribution:
-      'Engineered Mongoose data schemas, designed RESTful API controllers, and built the administrative dashboard views with reusable table and card components.',
-    architecture:
-      'Express REST API handles authenticated transactions and performs schema verification with Mongoose before writing to MongoDB. React frontend provides reactive state views.',
-    challenges:
-      'Implementing strict decimal precision for shareholding allocations without floating-point rounding anomalies.',
-    liveDemo: '#',
-    backendUrl: '',
-    github: 'https://github.com/sumitknic2006-wq',
-    statusBadge: 'Development Prototype',
+      'Enforcing strict intellectual property protection and zero-trust access control for private schematics while enabling instant public QR verification for approved physical hardware displays.',
+    liveDemo: 'https://ec-lab-pydz.vercel.app/',
+    backendUrl: 'https://ec-lab-backend-2rxn.onrender.com/',
+    github: 'https://github.com/sumitknic2006-wq/EC-Lab',
+    statusBadge: 'Live Verified Deployment',
   },
   {
     slug: 'dsa-in-cpp',

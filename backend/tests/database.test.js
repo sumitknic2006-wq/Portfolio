@@ -113,7 +113,7 @@ test('Seed script is idempotent: running twice does not produce duplicates', asy
   // Run seed first time
   const firstRun = await seedDatabase();
   const projectCount1 = await Project.countDocuments();
-  assert.ok(projectCount1 >= 4);
+  assert.ok(projectCount1 >= 3);
 
   // Run seed second time
   const secondRun = await seedDatabase();

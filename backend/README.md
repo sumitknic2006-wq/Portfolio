@@ -244,7 +244,7 @@ Filters by `categoryKey`. Returns published skill categories with display orderi
 - `GET /api/v1/projects`
 - `GET /api/v1/projects?category=web`
 - `GET /api/v1/projects/:slug`
-Returns published portfolio projects (RESTIFY, StockSaathi AI, Investor Management App, DSA in C++). Draft projects (`isPublished: false`) are excluded.
+Returns published portfolio projects (RESTIFY, EC LAB, DSA in C++). Draft projects (`isPublished: false`) are excluded.
 
 ### 5. Achievements
 - `GET /api/v1/achievements`

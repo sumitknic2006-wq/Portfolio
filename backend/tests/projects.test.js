@@ -19,7 +19,7 @@ test('GET /api/v1/projects returns 200 with list of verified projects from Mongo
   assert.equal(response.status, 200);
   assert.equal(response.body.success, true);
   assert.ok(Array.isArray(response.body.data));
-  assert.ok(response.body.data.length >= 4);
+  assert.ok(response.body.data.length >= 3);
   assert.equal(response.body.meta.count, response.body.data.length);
 
   // Check structure of first project

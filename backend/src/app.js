@@ -11,6 +11,9 @@ import { apiLimiter } from './middleware/rateLimiter.js';
 
 const app = express();
 
+// Trust the first proxy hop (e.g., Render/Cloudflare) so rate limiting tracks real client IPs
+app.set('trust proxy', 1);
+
 // 1. Helmet Security Headers
 app.use(
   helmet({

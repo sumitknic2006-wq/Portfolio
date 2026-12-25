@@ -3,6 +3,7 @@ import { dsaSchedulerService } from '../services/dsaScheduler.service.js';
 import { DsaSyncState } from '../models/DsaSyncState.js';
 import { env } from '../config/env.js';
 import { sendSuccess, sendError } from '../utils/apiResponse.js';
+import { extractCronSecret } from '../utils/cronAuth.js';
 
 export const dsaController = {
   /**
@@ -193,12 +194,7 @@ export const dsaController = {
    */
   async triggerCronSync(req, res) {
     try {
-      const authHeader = req.headers['authorization'];
-      const cronSecretHeader = req.headers['x-cron-secret'];
-      const querySecret = req.query.secret;
-      const bearerToken = authHeader?.startsWith('Bearer ') ? authHeader.slice(7) : null;
-
-      const providedSecret = cronSecretHeader || querySecret || bearerToken;
+      const providedSecret = extractCronSecret(req);
       if (env.CRON_SECRET && providedSecret !== env.CRON_SECRET) {
         return sendError(res, 'Unauthorized: Invalid or missing cron secret token.', 401);
       }

@@ -431,4 +431,47 @@ test('dsaScheduler prevents overlapping sync runs via concurrency lock', async (
   assert.equal(dsaScheduler.getStatus().isRunning, false);
 });
 
+test('cron webhook trusts proxy and bypasses API rate limiter only for valid cron secrets', async () => {
+  const { env } = await import('../src/config/env.js');
+  const { isAuthorizedCronRequest } = await import('../src/utils/cronAuth.js');
+
+  assert.equal(app.get('trust proxy'), 1);
+
+  assert.equal(
+    isAuthorizedCronRequest({
+      method: 'POST',
+      originalUrl: '/api/v1/dsa/sync/cron',
+      headers: { 'x-cron-secret': env.CRON_SECRET },
+    }),
+    true
+  );
+
+  assert.equal(
+    isAuthorizedCronRequest({
+      method: 'POST',
+      originalUrl: '/api/v1/dsa/sync/cron',
+      headers: { 'x-cron-secret': 'wrong_secret' },
+    }),
+    false
+  );
+
+  assert.equal(
+    isAuthorizedCronRequest({
+      method: 'GET',
+      originalUrl: '/api/v1/dsa/sync/cron',
+      headers: { 'x-cron-secret': env.CRON_SECRET },
+    }),
+    false
+  );
+
+  assert.equal(
+    isAuthorizedCronRequest({
+      method: 'POST',
+      originalUrl: '/api/v1/projects',
+      headers: { 'x-cron-secret': env.CRON_SECRET },
+    }),
+    false
+  );
+});
+
 

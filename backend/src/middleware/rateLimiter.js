@@ -1,6 +1,7 @@
 import rateLimit from 'express-rate-limit';
 import { env } from '../config/env.js';
 import { sendError } from '../utils/apiResponse.js';
+import { isAuthorizedCronRequest } from '../utils/cronAuth.js';
 
 /**
  * Standard API rate limiter for general endpoints
@@ -21,11 +22,11 @@ export const apiLimiter = rateLimit({
     );
   },
   skip: (req) => {
-    // Skip in test or development mode for localhost / local IP requests
+    // Skip in test or development mode for localhost / local IP requests, and exempt valid cron webhooks
     if (env.isTest || env.isDevelopment) {
       return true;
     }
-    return false;
+    return isAuthorizedCronRequest(req);
   },
 });
 
